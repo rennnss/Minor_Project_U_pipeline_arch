@@ -1,0 +1,17 @@
+{
+  "method": "shap.GradientExplainer",
+  "channel_names": [
+    "pre_vv",
+    "pre_vh",
+    "post_vv",
+    "post_vh"
+  ],
+  "channel_importance": [
+    0.0025710609650173143,
+    0.002025517681187235,
+    3.722371004768629e-05,
+    2.9493667650762184e-05
+  ],
+  "baseline_score": 0.2992812395095825,
+  "sample_score": 0.4503517746925354
+}

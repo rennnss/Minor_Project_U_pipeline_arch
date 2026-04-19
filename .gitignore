@@ -1,0 +1,42 @@
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Model artifacts and heavy binaries
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Data and runtime outputs
+input/
+outputs/
+outputs_*/
+training_output*/
+
+# Local caches/temp
+.cache/
+tmp/

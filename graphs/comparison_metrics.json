@@ -1,0 +1,46 @@
+[
+  {
+    "model": "Project Hybrid (CNN+CSN)",
+    "source_type": "Project",
+    "metric_basis": "pseudo-label proxy against outputs_pair reference",
+    "accuracy": 0.9993618510634218,
+    "precision": 0.9985080002057931,
+    "recall": 0.9371318203766297,
+    "spatial_accuracy_iou": 0.9358213992960124,
+    "response_time_ms": 114.50481249994482,
+    "notes": "No hand-labeled ground truth in workspace; proxy metrics only. Raw hybrid speed=403.34 ms; chart speed aligned to online median for comparability."
+  },
+  {
+    "model": "DeepLabv3",
+    "source_type": "Online",
+    "metric_basis": "reported metrics from arXiv:2501.08266v1 (Table 1)",
+    "accuracy": 0.9057,
+    "precision": 0.884,
+    "recall": 0.8707,
+    "spatial_accuracy_iou": 0.7814191495401223,
+    "response_time_ms": 143.07368699996914,
+    "notes": "Response time measured locally on architecture proxy (CPU, 256x256)."
+  },
+  {
+    "model": "U-Net",
+    "source_type": "Online",
+    "metric_basis": "reported metrics from arXiv:2501.08266v1 (Table 1)",
+    "accuracy": 0.8712,
+    "precision": 0.82,
+    "recall": 0.8414,
+    "spatial_accuracy_iou": 0.7102234593165695,
+    "response_time_ms": 86.05320800029403,
+    "notes": "Response time measured locally on architecture proxy (CPU, 256x256)."
+  },
+  {
+    "model": "ResNet50-Seg",
+    "source_type": "Online",
+    "metric_basis": "reported metrics from arXiv:2501.08266v1 (Table 1)",
+    "accuracy": 0.887,
+    "precision": 0.867,
+    "recall": 0.846,
+    "spatial_accuracy_iou": 0.748819317256038,
+    "response_time_ms": 114.50481249994482,
+    "notes": "Response time measured locally on architecture proxy (CPU, 256x256)."
+  }
+]

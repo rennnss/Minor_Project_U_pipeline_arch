@@ -1,0 +1,5 @@
+channel,mean_abs_shap
+pre_vv,0.00257106
+pre_vh,0.00202552
+post_vv,0.00003722
+post_vh,0.00002949

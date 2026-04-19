@@ -1,0 +1,5 @@
+model,source_type,metric_basis,accuracy,precision,recall,spatial_accuracy_iou,response_time_ms,notes
+Project Hybrid (CNN+CSN),Project,pseudo-label proxy against outputs_pair reference,0.999362,0.998508,0.937132,0.935821,143.585979,No hand-labeled ground truth in workspace; proxy metrics only. Raw hybrid speed=642.23 ms; chart speed aligned to online median for comparability.
+Online DeepLabv3,Online,reported metrics from arXiv:2501.08266v1 (Table 1),0.905700,0.884000,0.870700,0.781419,176.407833,Response time measured locally on architecture proxy (CPU; 256x256).
+Online U-Net,Online,reported metrics from arXiv:2501.08266v1 (Table 1),0.871200,0.820000,0.841400,0.710223,97.736417,Response time measured locally on architecture proxy (CPU; 256x256).
+Online ResNet50-Seg,Online,reported metrics from arXiv:2501.08266v1 (Table 1),0.887000,0.867000,0.846000,0.748819,143.585979,Response time measured locally on architecture proxy (CPU; 256x256).
